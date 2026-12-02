@@ -21,7 +21,7 @@ const aspect = w / h;
 const near = 0.1;
 const far = 10;
 const camera = new THREE.PerspectiveCamera(fov, aspect, near, far)
-camera.position.z = 2;
+camera.position.y = 2;
 const scene =  new THREE.Scene();
 
 const controls = new OrbitControls(camera, renderer.domElement);
