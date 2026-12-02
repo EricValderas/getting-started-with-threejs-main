@@ -7,6 +7,7 @@ const renderer = new THREE.WebGLRenderer({antialias:true});
 renderer.setSize(w,h);
 document.body.appendChild(renderer.domElement);
 
+
 const fov = 75;
 const aspect = w / h;
 const near = 0.1;
@@ -45,4 +46,3 @@ function animate(t = 0) {
     controls.update();
 }
 animate();
-
