@@ -1,5 +1,17 @@
  body {margin: 0;}
-
+#line {
+  color:rgb(255, 255, 255);
+  position: absolute;
+  font-weight:bold;
+  font-size:20px;
+  border: solid 1px #ffffff ;
+  bottom:25%;
+  width: 35%;
+  right: 5%;
+  text-align: right;
+  z-index: 200;
+  display:block;
+}
  
 #info {
   color:rgb(255, 255, 255);
@@ -8,7 +20,7 @@
   font-size:20px;
   bottom:20%;
   width: 100%;
-  right: 10%;
+  right: 5%;
   text-align: right;
   z-index: 200;
   display:block;
@@ -18,8 +30,8 @@
   position: absolute;
   font-weight:bold;
   font-size:20px;
-  bottom:10%;
-  right: 10%;
+  bottom:27%;
+  right: 6%;
   text-align: right;
   z-index: 200;
   display:block;
@@ -27,27 +39,10 @@
 
 @media screen and (max-width: 570px) {
 
-  #info {
-  color:rgb(255, 255, 255);
-  position: absolute;
-  font-weight:bold;
-  font-size:20px;
-  bottom:20%;
-  width: 100%;
-  text-align: center;
-  z-index: 200;
-  display:block;
-}
-#next {
-  color:rgb(255, 255, 255);
-  position: absolute;
-  font-weight:bold;
-  font-size:20px;
-  bottom:10%;
-  left: 50%;
-  text-align: center;
-  z-index: 200;
-  display:block;
-}
+  #line {
+  color:rgb(255, 0, 0);
   
- }
+}
+ 
+
+}
