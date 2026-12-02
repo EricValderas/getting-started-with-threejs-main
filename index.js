@@ -37,7 +37,7 @@ const mesh = new THREE.Mesh(geo,mat);
 scene.add(mesh);
 
 const wireMat = new THREE.MeshBasicMaterial({
-    color:0xff0055,
+    color:0xffffff,
     wireframe: true
 });
 const wireMesh = new THREE.Mesh(geo,wireMat);
