@@ -41,7 +41,7 @@ const wireMat = new THREE.MeshBasicMaterial({
     wireframe: true
 });
 const wireMesh = new THREE.Mesh(geo,wireMat);
-wireMesh.scale.setScalar(2);
+wireMesh.scale.setScalar(1.0001);
 mesh.add(wireMesh);
 
 const hemiLight = new THREE.HemisphereLight(0x0099ff,0xaa5500,0.1);
