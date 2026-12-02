@@ -30,7 +30,7 @@ controls.dampingFactor = 0.03;
 
 const geo = new THREE.IcosahedronGeometry(1.0,2);
 const mat = new THREE.MeshStandardMaterial({
-    color: 0xffffff,
+    color: 0xffff99,
     flatShading: true
 })
 const mesh = new THREE.Mesh(geo,mat);
