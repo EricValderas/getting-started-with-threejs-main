@@ -2,12 +2,16 @@ import * as THREE from "three"
 import { OrbitControls } from "jsm/controls/OrbitControls.js";
 
 document.getElementById("next").onclick = function() {  functionNext(); };  
+document.getElementById("star").onclick = function() {  functionStar(); };  
 const audioElement = document.querySelector("audio");
 var song = document.getElementById("myAudio");
 let randomScript = 0;
 let randomNumber = 0;
 let arrayTitle =[[],[],[]];
 let priceDesc = document.getElementById('Cancion');
+let musicOn = false;
+let musicBego = false;
+let todalaMusica = false;
 
 const w = window.innerWidth;
 const h = window.innerHeight;
@@ -49,24 +53,18 @@ mesh.add(wireMesh);
 const hemiLight = new THREE.HemisphereLight(0x0099ff,0xaa5500,0.1);
 scene.add(hemiLight);
 
-function animate(t = 0) {
-    requestAnimationFrame(animate);
-    mesh.rotation.y = t * 0.0001;
-    renderer.render(scene,camera);
-    controls.update();
-}
-animate();
-
-function functionNext(){
-  
-  BluesFunction();
-
-  if ("mediaSession" in navigator) {
+if ("mediaSession" in navigator) {
        navigator.mediaSession.setActionHandler("nexttrack", () => {
-
-        BluesFunction();
         
-  
+        if(musicBego==true)
+        {
+          BegoFunction();
+        }
+        if(todalaMusica==true)
+        {
+          BluesFunction();
+        }
+        
   });
   }
 
@@ -74,13 +72,52 @@ function functionNext(){
         "ended",
         () => 
       {
-        BluesFunction();
-        
+        if(musicBego==true)
+        {
+          BegoFunction();
+        }
+        if(todalaMusica==true)
+        {
+          BluesFunction();
+        }
+   
       },
         
       );
 
 
+
+function animate(t = 0) {
+    requestAnimationFrame(animate);
+
+    if(musicOn==true){
+      if(musicBego==true)
+      {
+        camera.position.z -= 0.001;
+      }
+      if(todalaMusica==true){
+      camera.position.z += 0.001;
+    }
+    }
+    
+    mesh.rotation.y = t * 0.0001;
+    renderer.render(scene,camera);
+    controls.update();
+}
+animate();
+
+function functionNext(){  
+  BluesFunction();
+  musicOn=true;
+  todalaMusica=true;
+  musicBego=false;
+ }
+
+ function functionStar(){  
+  BegoFunction();
+  musicOn=true;
+  todalaMusica=false;
+  musicBego=true;
  }
 
  function BluesFunction(){
@@ -140,11 +177,175 @@ function functionNext(){
                     audioElement.play();
                     document.title = arrayTitle[0][randomNumber];
                     priceDesc.innerHTML = arrayTitle[0][randomNumber];
-                    Portada.src = arrayTitle[2][randomNumber];
+                    
   
             
         }
 
+         function BegoFunction(){
+  
+          arrayTitle = listaBego
+               
+                    randomNumber = Math.floor(Math.random()*arrayTitle[0].length);
+                    navigator.mediaSession.metadata = new MediaMetadata({
+                    title: arrayTitle[0][randomNumber],
+                    artist: "Temazos",
+                    album: "",
+                    artwork: [{ src: arrayTitle[2][randomNumber] }],
+                  });
+          
+                    audioElement.src= arrayTitle[1][randomNumber];
+                    audioElement.play();
+                    document.title = arrayTitle[0][randomNumber];
+                    priceDesc.innerHTML = arrayTitle[0][randomNumber];
+                    
+  
+            
+        }
+
+ const listaBego = [
+    [
+       "A la huelga - Canción popular del 36", 
+       "About a girl - Nirvana", 
+       "Adios reina mía - Eskorbuto",
+       "Al cantar - Platero y Tú",
+
+         /* "Love Street - The Doors", 
+          "Heart Shaped Box - Nirvana",
+          "In Bloom - Nirvana",
+          "Hey Bulldog - The Beatles",
+          "Please Mr Postman - The Beatles",
+          "Here Comes The Sun - The Beatles",
+          "Don't Let Me Down - The Beatles",
+          
+          "Blackbird - The Beatles",
+          "Suzie Q. - Creedence Clerwater Revival",
+          "I Heard It Through The Grapevine - Creedence Clerwater Revival",
+          "Have You Ever Seen The Rain - Creedence Clerwater Revival",
+
+          "Cotton Fields - Creedence Clerwater Revival",
+          "Lemon Tree - Fool´s Garden",
+          "California Dreamin´ - The Mamas and The Papas",
+          "Beat It - Michael Jackson",
+          "Black or White - Michael Jackson",
+          "Billie Jean - Michael Jackson",
+          "Thriller - Michael Jackson",
+          "Come As You Are - Nirvana",
+          "Lithium - Nirvana",
+          "Smells Like Teen Spirit - Nirvana",
+
+          "A la huelga - Rolando Alarcon",
+          "About a girl - Nirvana",
+          "Adios reina mía - Eskorbuto",
+          "Al cantar - Platero y Tú",
+          "All the things she said - T.A.T.U.",
+          "Alucinante - Platero y tu",
+          "Ama, ama, ama y ensancha el alma - Extremoduro",
+          "Amanece - Chicharrica",
+          "American idiot - Green Day",
+          "Baila morena - Maná Zucchero",
+          "Blitzkrieg Bop - Ramones",
+          "Boulevard of broken dreams - Green Day",
+          "Bribriblibli - Extremoduro",
+          "Bubamara - Goran Bregovic",
+          "Buscando una luna - Extremoduro",
+          "Carne para la picadora - La polla records",
+          "Cerebros destruidos - Eskorbuto",
+          "Cigarrito - Platero y Tú",
+          "Come as you are - Nirvana",
+          "Come Together - The Beatles",
+          "Corazón de mimbre - Marea",
+          "Creep - Radiohead",
+          "Cuidado - Eskorbuto",
+          "Don´t look back in anger - Oasis",
+          "Don´t speak - No Doubt",
+          "Dreams - The Cranberries",
+          "Dulce introducción al caos - Extremoduro",
+          "El roce de tu cuerpo - Platero y Tú",
+          "Ellos dicen mierda - La Polla Records",
+          "Enamorado de la muerte - RIP",
+          "Entre dos tierras - Heroes del Silencio",
+          "Friday I´m in love - The Cure",
+          "Gallo negro, gallo rojo - Chicho Sanchez Ferlosio",
+          "Golfa - Extremoduro",
+          "Good riddance - Green Day",
+          "Heart of gold - Neil Young",
+          "Historia triste - Eskorbuto",
+          "Hotel california - Gipsy Kings",
+          "Indian Summer - The Doors",
+          "Ines - Boikot",
+          "Jesucristo García - Extremoduro",
+          "Just my imagination - The Cranberries",
+          "Kalasnjikov - Goran Bregovic",
+          "Kualquier dia - Piperrak",
+          "La isla bonita - Madonna",
+          "La mala reputación - Paco Ibañez",
+          "La paloma de la paz - Chicho Sanchez Ferlosio",
+          "La rabia y los sueños - Habeas Corpus",
+          "La sirena varada - Heroes del Silencio",
+          "La vereda de la puerta de atras - Extremoduro",
+          "Lambada - Kaoma",
+          "Lithium - Nirvana",
+          "Little by little - Oasis",
+          "Locura transitoria - Extremoduro",
+          "Lola - Cicatriz",
+          "London Calling - The Clash",
+          "Losing my religion - R.E.M.",
+          "Lounge Act - Nirvana",
+          "Lupita en la selva y el doctor - Chicha Libre",
+          "Maldito Duende - Heroes del Silencio",
+          "Mar adentro - Heroes del Silencio",
+          "Mi espiritu imperecedero - Extremoduro",
+          "Mierda de ciudad - Kortatu",
+          "Mucha policía, poca diversión - Eskorbuto",
+          "No puedes dejer el Punk - Asto Pituak",
+          "No somos nada - La Polla Records",
+          "Numb - Linkin Park",
+          "Old Man - Neil Young",
+          "Otra noche - Kaotiko",
+          "P'aquí p'allá - La Fuga",
+          "Primavera en la selva - Chicha Libre",
+          "Psycho Killer - Talking Heads",
+          "Rojitas - Extrechinato y Tu",
+          "Salgo a la calle - Elektroduendes",
+          "Salir - Extremoduro",
+          "Sarà perché ti amo - Ricchi E Poveri",
+          "She´s Electric - Oasis",
+          "Somebody that I used to know - Gotye",
+          "Something in the way - Nirvana",
+          "Sonido Amazonico - Chicha Libre",
+          "Starman - David Bowie",
+          "Sucede - Extremoduro",
+          "The man who sold the world - Nirvana",
+          "The passenger - Iggy Pop",
+          "Toxicity - System of a Down",
+          "Tras la barra - Platero y Tú",
+          "Twist and shout - The Beatles",
+          "Txus - La Polla Records",
+          "Volar - ?",
+          "Where is my mind - Pixies",
+          "Ya no quedan mas cojones - Eskorbuto",
+          "Zombie - The Cranberries",
+
+          */
+       
+    ],
+    [
+        "https://www.dropbox.com/scl/fi/926e4eeyjqivu381y2x8m/A-la-Huelga_spotdown.org.mp3?rlkey=9444unizufdg91mc8h9jxqsaf&st=zo8i2gm7&dl=1",
+        "https://www.dropbox.com/scl/fi/abissmwlqx9zhfmm6yzyw/About-A-Girl_spotdown.org.mp3?rlkey=4zxu0b6s1gvjkhil1azle6ekc&st=y6n31k95&dl=1",
+        "https://www.dropbox.com/scl/fi/hx6igdfki3jbjpx31xqsk/Adios-Reina-Mia_spotdown.org.mp3?rlkey=ifpgzj3gczpy63g7poiv8ls5e&st=8iwvria7&dl=1",
+        "https://www.dropbox.com/scl/fi/cs40h3y0kjody4tx9awdb/Al-cantar_spotdown.org.mp3?rlkey=n0nvp115r9wwox1oxwzwosfpi&st=h14n1awv&dl=1",
+        
+    ],  
+    [
+        "https://www.dropbox.com/scl/fi/2mgolka1eftz7z7c9w0il/littlebobandlollipops.jpg?rlkey=01q9snmf4dqcx0thkx3rcete8&st=487w1dua&dl=1",
+        "https://www.dropbox.com/scl/fi/2mgolka1eftz7z7c9w0il/littlebobandlollipops.jpg?rlkey=01q9snmf4dqcx0thkx3rcete8&st=487w1dua&dl=1",
+        "https://www.dropbox.com/scl/fi/2mgolka1eftz7z7c9w0il/littlebobandlollipops.jpg?rlkey=01q9snmf4dqcx0thkx3rcete8&st=487w1dua&dl=1",
+        "https://www.dropbox.com/scl/fi/2mgolka1eftz7z7c9w0il/littlebobandlollipops.jpg?rlkey=01q9snmf4dqcx0thkx3rcete8&st=487w1dua&dl=1",
+        
+     
+    ]
+];
 
 
        
@@ -2131,7 +2332,7 @@ const lastkindwords = [
           "We need lasers- Pol Pot",
           "Riding the storm - Pol Pot",
           "Time must die - Pol Pot",
-          "Esibar - Pol Pot",
+          "Eisbar - Pol Pot",
         ],
         [
          "https://www.dropbox.com/scl/fi/wbxc2t1p32xllwpfpekjp/01-Pol-Pot-This-area.mp3?rlkey=zxuvka8sj41b3v8mklapc9vv0&st=u1d9ehlx&dl=1",

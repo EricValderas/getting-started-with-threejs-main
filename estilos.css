@@ -31,15 +31,29 @@
   font-weight:bold;
   font-size:20px;
   bottom:17%;
-  right: 6%;
+  right: 10%;
   text-align: right;
   z-index: 200;
   display:block;
 }
 #next :hover {
   cursor: pointer;
-  width: 35px;
-  height: 35px;
+  content: url("https://www.dropbox.com/scl/fi/scfiiuf093a8ox7p5f5xi/chevron.png?rlkey=1smcj4u3gonvdz1sbaxokijlb&st=ju4b8xej&dl=1");
+}
+#star {
+  cursor: pointer;
+  position: absolute;
+  font-weight:bold;
+  font-size:20px;
+  bottom:17%;
+  right: 5%;
+  text-align: right;
+  z-index: 200;
+  display:block;
+}
+#star :hover {
+  cursor: pointer;
+  content: url("https://www.dropbox.com/scl/fi/r251m32qusbw538fhoqrf/star.png?rlkey=q1vy636x6vki7kua4csa5g1ql&st=kbypahvu&dl=1");
 }
 H5{
   font-family: "Outfit", sans-serif;
