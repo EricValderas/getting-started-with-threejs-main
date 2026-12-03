@@ -65,7 +65,7 @@ H5{
   color: #ffffff;
 }
 
-@media screen and (max-width: 570px) {
+@media screen and (min-width: 580px) {
 
   #line {
   color:rgb(255, 0, 0);
