@@ -7,7 +7,7 @@ var song = document.getElementById("myAudio");
 let randomScript = 0;
 let randomNumber = 0;
 let arrayTitle =[[],[],[]];
-let priceDesc = document.getElementById('info');
+let priceDesc = document.getElementById('Cancion');
 
 const w = window.innerWidth;
 const h = window.innerHeight;
@@ -16,11 +16,11 @@ renderer.setSize(w,h);
 document.body.appendChild(renderer.domElement);
 
 
-const fov = 75;
+let fov = 100;
 const aspect = w / h;
 const near = 0.1;
 const far = 10;
-const camera = new THREE.PerspectiveCamera(fov, aspect, near, far)
+let camera = new THREE.PerspectiveCamera(fov, aspect, near, far)
 camera.position.y = 2;
 const scene =  new THREE.Scene();
 
@@ -37,12 +37,14 @@ const mesh = new THREE.Mesh(geo,mat);
 scene.add(mesh);
 
 const wireMat = new THREE.MeshBasicMaterial({
-    color:0xffffff,
-    wireframe: true
+color:0xffffff,
+wireframe: true
 });
 const wireMesh = new THREE.Mesh(geo,wireMat);
 wireMesh.scale.setScalar(1.0001);
 mesh.add(wireMesh);
+
+
 
 const hemiLight = new THREE.HemisphereLight(0x0099ff,0xaa5500,0.1);
 scene.add(hemiLight);
@@ -63,6 +65,7 @@ function functionNext(){
        navigator.mediaSession.setActionHandler("nexttrack", () => {
 
         BluesFunction();
+        
   
   });
   }
@@ -72,6 +75,7 @@ function functionNext(){
         () => 
       {
         BluesFunction();
+        
       },
         
       );
