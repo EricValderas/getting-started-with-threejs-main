@@ -205,10 +205,33 @@ function functionNext(){
 
  const listaBego = [
     [
-       "A la huelga - Canción popular del 36", 
+       "A la huelga - Rolando Alarcon", 
        "About a girl - Nirvana", 
        "Adios reina mía - Eskorbuto",
        "Al cantar - Platero y Tú",
+       "American idiot - Green Day",
+
+       "Baila morena - Maná Zucchero",
+       "Blackbird - The Beatles",
+       "Blitzkrieg Bop - Ramones",
+       "Boulevard of Broken Dreams - Green Day",
+       "Bribriblibli - Extremoduro",
+
+       "Bubamara - Goran Bregovic",
+       "Buscando una luna - Extremoduro",
+       "California Dreamin´ - The Mamas and The Papas",
+       "Carne para la picadora - La polla records",
+       "Cerebros destruidos - Eskorbuto",
+
+       "Cigarrito - Platero y Tú",
+       "Clint Eastwood - Gorillaz",
+       "Come As You Are - Nirvana",
+       "Come Together - The Beatles",
+       "Corazón de mimbre - Marea",
+
+       "Cotton Fields - Creedence Clerwater Revival",
+       "Creep - Radiohead",
+       "Cuidado - Eskorbuto",
 
          /* "Love Street - The Doors", 
           "Heart Shaped Box - Nirvana",
@@ -217,46 +240,26 @@ function functionNext(){
           "Please Mr Postman - The Beatles",
           "Here Comes The Sun - The Beatles",
           "Don't Let Me Down - The Beatles",
-          
-          "Blackbird - The Beatles",
           "Suzie Q. - Creedence Clerwater Revival",
           "I Heard It Through The Grapevine - Creedence Clerwater Revival",
           "Have You Ever Seen The Rain - Creedence Clerwater Revival",
 
-          "Cotton Fields - Creedence Clerwater Revival",
           "Lemon Tree - Fool´s Garden",
-          "California Dreamin´ - The Mamas and The Papas",
           "Beat It - Michael Jackson",
           "Black or White - Michael Jackson",
           "Billie Jean - Michael Jackson",
           "Thriller - Michael Jackson",
-          "Come As You Are - Nirvana",
           "Lithium - Nirvana",
           "Smells Like Teen Spirit - Nirvana",
 
-          "A la huelga - Rolando Alarcon",
-          "About a girl - Nirvana",
-          "Adios reina mía - Eskorbuto",
-          "Al cantar - Platero y Tú",
+          
+          
+          
+          
           "All the things she said - T.A.T.U.",
           "Alucinante - Platero y tu",
           "Ama, ama, ama y ensancha el alma - Extremoduro",
           "Amanece - Chicharrica",
-          "American idiot - Green Day",
-          "Baila morena - Maná Zucchero",
-          "Blitzkrieg Bop - Ramones",
-          "Boulevard of broken dreams - Green Day",
-          "Bribriblibli - Extremoduro",
-          "Bubamara - Goran Bregovic",
-          "Buscando una luna - Extremoduro",
-          "Carne para la picadora - La polla records",
-          "Cerebros destruidos - Eskorbuto",
-          "Cigarrito - Platero y Tú",
-          "Come as you are - Nirvana",
-          "Come Together - The Beatles",
-          "Corazón de mimbre - Marea",
-          "Creep - Radiohead",
-          "Cuidado - Eskorbuto",
           "Don´t look back in anger - Oasis",
           "Don´t speak - No Doubt",
           "Dreams - The Cranberries",
@@ -335,6 +338,29 @@ function functionNext(){
         "https://www.dropbox.com/scl/fi/abissmwlqx9zhfmm6yzyw/About-A-Girl_spotdown.org.mp3?rlkey=4zxu0b6s1gvjkhil1azle6ekc&st=y6n31k95&dl=1",
         "https://www.dropbox.com/scl/fi/hx6igdfki3jbjpx31xqsk/Adios-Reina-Mia_spotdown.org.mp3?rlkey=ifpgzj3gczpy63g7poiv8ls5e&st=8iwvria7&dl=1",
         "https://www.dropbox.com/scl/fi/cs40h3y0kjody4tx9awdb/Al-cantar_spotdown.org.mp3?rlkey=n0nvp115r9wwox1oxwzwosfpi&st=h14n1awv&dl=1",
+        "https://www.dropbox.com/scl/fi/f91ro09iq7h7buju8gai8/American-Idiot_spotdown.org.mp3?rlkey=ata5wx9qxgfhreizq3acxuyu6&st=70wg9nip&dl=1",
+
+        "https://www.dropbox.com/scl/fi/akig727uvwmcqek54jcpv/Baila-Morena_spotdown.org.mp3?rlkey=i9bg9tatk587j4w28y1si1cwh&st=in8evg0s&dl=1",
+        "https://www.dropbox.com/scl/fi/0g42yrg63uso13fnx771l/Blackbird-Remastered-2009_spotdown.org.mp3?rlkey=bqosof23et3ax2q7ejglwhbo6&st=v2lso2o6&dl=1",
+        "https://www.dropbox.com/scl/fi/ebjrrqv05hrpq0kewhwh6/Blitzkrieg-Bop-2016-Remaster_spotdown.org.mp3?rlkey=0p0yoj5dhm22ez7w0jzsuga48&st=11p95j4w&dl=1",
+        "https://www.dropbox.com/scl/fi/aiboa64fvbmjwl4msc839/Boulevard-of-Broken-Dreams_spotdown.org.mp3?rlkey=08qw70rv1yulqne9hpga5i8vs&st=urc48wmt&dl=1",
+        "https://www.dropbox.com/scl/fi/xw95r2d8t8ly0pl6thj9b/Bribriblibli-Versi-n-2004_spotdown.org.mp3?rlkey=ad5ibenqyrh70jj12a4r95nxa&st=l97kzs1t&dl=1",
+
+        "https://www.dropbox.com/scl/fi/8a2w3wgo4rkxtvctoumfl/Bubamara-Main-Version-_spotdown.org.mp3?rlkey=j39mzq1dz1xzhwkvn6g3b1o56&st=kew9zoki&dl=1",
+        "https://www.dropbox.com/scl/fi/ypwi0kw5bic1gndxx613x/Buscando-una-luna_spotdown.org.mp3?rlkey=lqxqks2ol700d1e3fdllq16z4&st=55xht3af&dl=1",
+        "https://www.dropbox.com/scl/fi/pvsxictmhanr6u1pbp93j/California-Dreamin-Single-Version_spotdown.org.mp3?rlkey=08hzkbqml88xb945ud91z9kxk&st=263sfyji&dl=1",
+        "https://www.dropbox.com/scl/fi/1i4h6bmo1xwp8vqv812ud/Carne-para-la-Picadora_spotdown.org.mp3?rlkey=xidzw36u551f853yn9asm7ijw&st=0asfdrh5&dl=1",
+        "https://www.dropbox.com/scl/fi/ambs9i4xk0d27896m9y3z/Cerebros-Destruidos_spotdown.org.mp3?rlkey=sndag9941z4xv8ybg468qtw55&st=zmdcc4pl&dl=1",
+
+        "https://www.dropbox.com/scl/fi/l5awkgfz6t6w9adnfxg5k/Cigarrito_spotdown.org.mp3?rlkey=8mf1wyte8fcvm247fdorkphi4&st=nf8m5agl&dl=1",
+        "https://www.dropbox.com/scl/fi/nfg9h6rumsi084oarhdkq/Clint-Eastwood_spotdown.org.mp3?rlkey=c158nd8ebckhcxwvow7ll62mv&st=snsypi9h&dl=1",
+        "https://www.dropbox.com/scl/fi/fddbqdht88rdvmwmby2ff/Come-As-You-Are_spotdown.org.mp3?rlkey=1wny39rv2bnmoifdjq71kdyt5&st=c2r4d78f&dl=1",
+        "https://www.dropbox.com/scl/fi/3k572l9wpjk09jkd62fh2/Come-Together-Remastered-2009_spotdown.org.mp3?rlkey=x1m73tu1pxz89b9rsm9qhetu6&st=ipibrfjx&dl=1",
+        "https://www.dropbox.com/scl/fi/p9gmrz2zwcyqdvkj6r2ug/Coraz-n-de-Mimbre_spotdown.org.mp3?rlkey=no8stolkgmaarvotrqrd1p73g&st=o9ek4tbu&dl=1",
+
+        "https://www.dropbox.com/scl/fi/vbmh29jbxtopgra8kdemm/Cotton-Fields_spotdown.org.mp3?rlkey=dsi6w42rj7indz556jbx86a5o&st=xjkoud3w&dl=1",
+        "https://www.dropbox.com/scl/fi/am1uxmgdnvd7zs1lkionq/Creep_spotdown.org.mp3?rlkey=04u2nqc816ca317r9hqrph3jj&st=s202b54c&dl=1",
+        "https://www.dropbox.com/scl/fi/ydmokd2n02i43y6oh40wa/Cuidado_spotdown.org.mp3?rlkey=9wi913ga6r30ihpl78b4oqubm&st=301oz1s3&dl=1",
         
     ],  
     [
@@ -342,6 +368,30 @@ function functionNext(){
         "https://www.dropbox.com/scl/fi/2mgolka1eftz7z7c9w0il/littlebobandlollipops.jpg?rlkey=01q9snmf4dqcx0thkx3rcete8&st=487w1dua&dl=1",
         "https://www.dropbox.com/scl/fi/2mgolka1eftz7z7c9w0il/littlebobandlollipops.jpg?rlkey=01q9snmf4dqcx0thkx3rcete8&st=487w1dua&dl=1",
         "https://www.dropbox.com/scl/fi/2mgolka1eftz7z7c9w0il/littlebobandlollipops.jpg?rlkey=01q9snmf4dqcx0thkx3rcete8&st=487w1dua&dl=1",
+        "https://www.dropbox.com/scl/fi/2mgolka1eftz7z7c9w0il/littlebobandlollipops.jpg?rlkey=01q9snmf4dqcx0thkx3rcete8&st=487w1dua&dl=1",
+
+        "https://www.dropbox.com/scl/fi/2mgolka1eftz7z7c9w0il/littlebobandlollipops.jpg?rlkey=01q9snmf4dqcx0thkx3rcete8&st=487w1dua&dl=1",
+        "https://www.dropbox.com/scl/fi/2mgolka1eftz7z7c9w0il/littlebobandlollipops.jpg?rlkey=01q9snmf4dqcx0thkx3rcete8&st=487w1dua&dl=1",
+        "https://www.dropbox.com/scl/fi/2mgolka1eftz7z7c9w0il/littlebobandlollipops.jpg?rlkey=01q9snmf4dqcx0thkx3rcete8&st=487w1dua&dl=1",
+        "https://www.dropbox.com/scl/fi/2mgolka1eftz7z7c9w0il/littlebobandlollipops.jpg?rlkey=01q9snmf4dqcx0thkx3rcete8&st=487w1dua&dl=1",
+        "https://www.dropbox.com/scl/fi/2mgolka1eftz7z7c9w0il/littlebobandlollipops.jpg?rlkey=01q9snmf4dqcx0thkx3rcete8&st=487w1dua&dl=1",
+
+        "https://www.dropbox.com/scl/fi/2mgolka1eftz7z7c9w0il/littlebobandlollipops.jpg?rlkey=01q9snmf4dqcx0thkx3rcete8&st=487w1dua&dl=1",
+        "https://www.dropbox.com/scl/fi/2mgolka1eftz7z7c9w0il/littlebobandlollipops.jpg?rlkey=01q9snmf4dqcx0thkx3rcete8&st=487w1dua&dl=1",
+        "https://www.dropbox.com/scl/fi/2mgolka1eftz7z7c9w0il/littlebobandlollipops.jpg?rlkey=01q9snmf4dqcx0thkx3rcete8&st=487w1dua&dl=1",
+        "https://www.dropbox.com/scl/fi/2mgolka1eftz7z7c9w0il/littlebobandlollipops.jpg?rlkey=01q9snmf4dqcx0thkx3rcete8&st=487w1dua&dl=1",
+        "https://www.dropbox.com/scl/fi/2mgolka1eftz7z7c9w0il/littlebobandlollipops.jpg?rlkey=01q9snmf4dqcx0thkx3rcete8&st=487w1dua&dl=1",
+
+        "https://www.dropbox.com/scl/fi/2mgolka1eftz7z7c9w0il/littlebobandlollipops.jpg?rlkey=01q9snmf4dqcx0thkx3rcete8&st=487w1dua&dl=1",
+        "https://www.dropbox.com/scl/fi/2mgolka1eftz7z7c9w0il/littlebobandlollipops.jpg?rlkey=01q9snmf4dqcx0thkx3rcete8&st=487w1dua&dl=1",
+        "https://www.dropbox.com/scl/fi/2mgolka1eftz7z7c9w0il/littlebobandlollipops.jpg?rlkey=01q9snmf4dqcx0thkx3rcete8&st=487w1dua&dl=1",
+        "https://www.dropbox.com/scl/fi/2mgolka1eftz7z7c9w0il/littlebobandlollipops.jpg?rlkey=01q9snmf4dqcx0thkx3rcete8&st=487w1dua&dl=1",
+        "https://www.dropbox.com/scl/fi/2mgolka1eftz7z7c9w0il/littlebobandlollipops.jpg?rlkey=01q9snmf4dqcx0thkx3rcete8&st=487w1dua&dl=1",
+
+         "https://www.dropbox.com/scl/fi/2mgolka1eftz7z7c9w0il/littlebobandlollipops.jpg?rlkey=01q9snmf4dqcx0thkx3rcete8&st=487w1dua&dl=1",
+         "https://www.dropbox.com/scl/fi/2mgolka1eftz7z7c9w0il/littlebobandlollipops.jpg?rlkey=01q9snmf4dqcx0thkx3rcete8&st=487w1dua&dl=1",
+         "https://www.dropbox.com/scl/fi/ydmokd2n02i43y6oh40wa/Cuidado_spotdown.org.mp3?rlkey=9wi913ga6r30ihpl78b4oqubm&st=301oz1s3&dl=1",
+        
         
      
     ]
