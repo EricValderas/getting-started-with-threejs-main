@@ -281,6 +281,12 @@ function functionNext(){
        "Lounge Act - Nirvana",
        "Lupita en la selva y el doctor - Chicha Libre",
        "Maldito Duende - Heroes del Silencio",
+       "Mar adentro - Heroes del Silencio",
+       "Mi espiritu imperecedero - Extremoduro",
+       
+       "Mierda de ciudad - Kortatu",
+       "Mrs. Robinson - Simon & Garfunkel",
+       "Mucha policía, poca diversión - Eskorbuto",
 
          /* "Love Street - The Doors", 
           "Heart Shaped Box - Nirvana",
@@ -310,10 +316,7 @@ function functionNext(){
           "La paloma de la paz - Chicho Sanchez Ferlosio",
           "La rabia y los sueños - Habeas Corpus",
           "La sirena varada - Heroes del Silencio",
-          "Mar adentro - Heroes del Silencio",
-          "Mi espiritu imperecedero - Extremoduro",
-          "Mierda de ciudad - Kortatu",
-          "Mucha policía, poca diversión - Eskorbuto",
+          
           "No puedes dejer el Punk - Asto Pituak",
           "No somos nada - La Polla Records",
           "Numb - Linkin Park",
@@ -420,7 +423,12 @@ function functionNext(){
         "https://www.dropbox.com/scl/fi/3x627ciwpn2sydjc8hdk1/Lounge-Act_spotdown.org.mp3?rlkey=a95dmv8ym8qm55fif3jl5ds51&st=8ztaop15&dl=1",
         "https://www.dropbox.com/scl/fi/pudoxmpaedcywmawfam52/Lupita-En-La-Selva-Y-El-Doctor_spotdown.org.mp3?rlkey=aiwow0hrqdaheren762anot3v&st=7pxqglvx&dl=1",
         "https://www.dropbox.com/scl/fi/qyfop5z1e23g2vbphwmxp/Maldito-duende_spotdown.org.mp3?rlkey=b9s63cjeriud7jk3yaylqjilw&st=dmbgbs2p&dl=1",
-        
+        "https://www.dropbox.com/scl/fi/xuypa8g3yiv8w7zlk5iid/Mar-adentro_spotdown.org.mp3?rlkey=vs3z8yn31adqxq84xu74y7kpw&st=utr2uy5x&dl=1",
+        "https://www.dropbox.com/scl/fi/t7thwd9exyq4fq65lhdfu/Mi-esp-ritu-imperecedero_spotdown.org.mp3?rlkey=wvgo7n9xa8d1bmh20bwif09xi&st=eo7do2q5&dl=1",
+
+        "https://www.dropbox.com/scl/fi/7np6p5ux5k55amopjqecm/Mierda-de-Ciudad_spotdown.org.mp3?rlkey=2a8c8aln64qtbhhh99nvxrht1&st=uzk7rh46&dl=1",
+        "https://www.dropbox.com/scl/fi/3mgp2iarlxq6tatc5enh3/Mrs.-Robinson_spotdown.org.mp3?rlkey=oof2p8wsfbdbxfcru7foys1yk&st=swtlm8ti&dl=1",
+        "https://www.dropbox.com/scl/fi/mzorauy7w56ex6k3rofep/Mucha-polic-a-poca-diversi-n_spotdown.org.mp3?rlkey=053uxkl7lfntgzv1xortvx81w&st=3nw5bj5h&dl=1",
         
     ],  
     [
@@ -498,6 +506,13 @@ function functionNext(){
         "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
         "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
         "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
+        "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
+        "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
+
+         "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
+         "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
+         "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
+         
         
         
      
