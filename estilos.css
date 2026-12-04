@@ -5,8 +5,8 @@
   font-weight:bold;
   font-size:20px;
   border: solid 1px #ffffff ;
-  bottom:25%;
-  width: 35%;
+  bottom:15%;
+  width: 90%;
   right: 5%;
   text-align: right;
   z-index: 200;
@@ -18,7 +18,7 @@
   position: absolute;
   font-weight:bold;
   font-size:20px;
-  bottom:20%;
+  bottom:10%;
   width: 100%;
   right: 5%;
   text-align: right;
@@ -30,8 +30,8 @@
   position: absolute;
   font-weight:bold;
   font-size:20px;
-  bottom:17%;
-  right: 10%;
+  bottom:8%;
+  right: 20%;
   text-align: right;
   z-index: 200;
   display:block;
@@ -45,8 +45,8 @@
   position: absolute;
   font-weight:bold;
   font-size:20px;
-  bottom:17%;
-  right: 5%;
+  bottom:8%;
+  right: 10%;
   text-align: right;
   z-index: 200;
   display:block;

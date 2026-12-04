@@ -50,7 +50,7 @@ mesh.add(wireMesh);
 
 
 
-const hemiLight = new THREE.HemisphereLight(0x0099ff,0xaa5500,0.1);
+let hemiLight = new THREE.HemisphereLight(0x0099ff,0xaa5500,0.1);
 scene.add(hemiLight);
 
 if ("mediaSession" in navigator) {
@@ -93,11 +93,14 @@ function animate(t = 0) {
     if(musicOn==true){
       if(musicBego==true)
       {
+        
         camera.position.z -= 0.001;
       }
       if(todalaMusica==true){
+
       camera.position.z += 0.001;
-    }
+      
+      }
     }
     
     mesh.rotation.y = t * 0.0001;
