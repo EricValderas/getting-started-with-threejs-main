@@ -287,6 +287,25 @@ function functionNext(){
        "Mierda de ciudad - Kortatu",
        "Mrs. Robinson - Simon & Garfunkel",
        "Mucha policía, poca diversión - Eskorbuto",
+       "No puedes dejer el Punk - Asto Pituak",
+       "No somos nada - La Polla Records",
+
+       "Numb - Linkin Park",
+       "Old Man - Neil Young",
+       "Otra noche - Kaotiko",
+       "P'aquí, p'allá - La Fuga",
+       "Primavera en la selva - Chicha Libre",
+
+       "Psycho Killer - Talking Heads",
+       "Rojitas - Extrechinato y Tu",
+       "Salgo a la calle - Elektroduendes",
+       "Salir - Extremoduro",
+       "Sará perche ti amo - Ricchi E Poveri",
+
+       "She´s Electric - Oasis",
+       "Somebody that I used to know - Gotye",
+       "Something in the way - Nirvana",
+       "Sonido Amazonico - Chicha Libre",
 
          /* "Love Street - The Doors", 
           "Heart Shaped Box - Nirvana",
@@ -316,23 +335,6 @@ function functionNext(){
           "La paloma de la paz - Chicho Sanchez Ferlosio",
           "La rabia y los sueños - Habeas Corpus",
           "La sirena varada - Heroes del Silencio",
-          
-          "No puedes dejer el Punk - Asto Pituak",
-          "No somos nada - La Polla Records",
-          "Numb - Linkin Park",
-          "Old Man - Neil Young",
-          "Otra noche - Kaotiko",
-          "P'aquí p'allá - La Fuga",
-          "Primavera en la selva - Chicha Libre",
-          "Psycho Killer - Talking Heads",
-          "Rojitas - Extrechinato y Tu",
-          "Salgo a la calle - Elektroduendes",
-          "Salir - Extremoduro",
-          "Sarà perché ti amo - Ricchi E Poveri",
-          "She´s Electric - Oasis",
-          "Somebody that I used to know - Gotye",
-          "Something in the way - Nirvana",
-          "Sonido Amazonico - Chicha Libre",
           "Starman - David Bowie",
           "Sucede - Extremoduro",
           "The man who sold the world - Nirvana",
@@ -429,6 +431,26 @@ function functionNext(){
         "https://www.dropbox.com/scl/fi/7np6p5ux5k55amopjqecm/Mierda-de-Ciudad_spotdown.org.mp3?rlkey=2a8c8aln64qtbhhh99nvxrht1&st=uzk7rh46&dl=1",
         "https://www.dropbox.com/scl/fi/3mgp2iarlxq6tatc5enh3/Mrs.-Robinson_spotdown.org.mp3?rlkey=oof2p8wsfbdbxfcru7foys1yk&st=swtlm8ti&dl=1",
         "https://www.dropbox.com/scl/fi/mzorauy7w56ex6k3rofep/Mucha-polic-a-poca-diversi-n_spotdown.org.mp3?rlkey=053uxkl7lfntgzv1xortvx81w&st=3nw5bj5h&dl=1",
+        "https://www.dropbox.com/scl/fi/7mw6p3dzqtfscxdeh8366/No-Puedes-Dejar-el-Punk_spotdown.org.mp3?rlkey=5yk3dp5pxsuvocjrlfmg3d27j&st=6munzmyc&dl=1",
+        "https://www.dropbox.com/scl/fi/bi4uyph07490z2atw9dgt/No-Somos-Nada_spotdown.org.mp3?rlkey=dwkca8152bygrs0l2zmevq63d&st=f8yqj762&dl=1",
+
+        "https://www.dropbox.com/scl/fi/wae007uj5cjw63dqsdwwx/Numb_spotdown.org.mp3?rlkey=bl0qhfsx54om8wz91zhmt1u74&st=uj29xj5g&dl=1",
+        "https://www.dropbox.com/scl/fi/gy1v2cpxu2ropvf8tvvud/Old-Man_spotdown.org.mp3?rlkey=ouzks5ppq01umxpjuakn7xkqx&st=y0gbx2gr&dl=1",
+        "https://www.dropbox.com/scl/fi/3yw4odce8gk2fppgz2wb7/Otra-Noche_spotdown.org.mp3?rlkey=ptfh3b2ymq4vijmfxk6e4ebo2&st=ubehrsc6&dl=1",
+        "https://www.dropbox.com/scl/fi/hfry0fef70859tfmvksp7/P-aqu-p-all-_spotdown.org.mp3?rlkey=51599mjsucm5jm3ilxubyee60&st=wnolvelb&dl=1",
+        "https://www.dropbox.com/scl/fi/k724hiqtbes3u2u7unnsc/Primavera-en-la-Selva_spotdown.org.mp3?rlkey=by1bi9gokii2oqzr2abmsyarz&st=8r2qemsv&dl=1",
+
+        "https://www.dropbox.com/scl/fi/es4l0xd7d2179y8aywpau/Psycho-Killer_spotdown.org.mp3?rlkey=v8agfw537jxyksu3yel7tsvkq&st=sju9w40k&dl=1",
+        "https://www.dropbox.com/scl/fi/caujlrth12n8zynxzuavd/Rojitas_spotdown.org.mp3?rlkey=7m1hawyslgki5719djfdp6mlw&st=mkciymkm&dl=1",
+        "https://www.dropbox.com/scl/fi/i0lrvoh1mo46jgjcgkblj/Salgo-a-La-Calle_spotdown.org.mp3?rlkey=j8om0z9lwac84dkbahol7ksfo&st=efp11pam&dl=1",
+        "https://www.dropbox.com/scl/fi/r2fqjh6agw5uoxt72lx9a/Salir_spotdown.org.mp3?rlkey=ea9jobczdm0qisq04nzrncb4z&st=9mhj4615&dl=1",
+        "https://www.dropbox.com/scl/fi/nuqov531xisk01ffajqqj/Sar-perch-ti-amo_spotdown.org.mp3?rlkey=suf9rkhhtrsv0iuwrl35bsbmy&st=6iofxle7&dl=1",
+
+        "https://www.dropbox.com/scl/fi/k979jl4giaeyz19h3webw/She-s-Electric-Remastered_spotdown.org.mp3?rlkey=b87o2akz9j347tr4pb84u5v0u&st=ie91lcmb&dl=1",
+        "https://www.dropbox.com/scl/fi/o4j4zehh8rlbqx5xkneld/Somebody-That-I-Used-To-Know_spotdown.org.mp3?rlkey=10twumb9b7g534trlg43hpb0a&st=5ywqs6dp&dl=1",
+        "https://www.dropbox.com/scl/fi/eg0itw6cetu1kx48btdmj/Something-In-The-Way_spotdown.org.mp3?rlkey=xz925aubewl8zcsa7yme3rwml&st=bm6px09s&dl=1",
+        "https://www.dropbox.com/scl/fi/s9g88tq99oqiupap9pda5/Sonido-Amazonico_spotdown.org.mp3?rlkey=3ob1qon7ccan3ezkqn76fh7ka&st=4n488oap&dl=1",
+        
         
     ],  
     [
@@ -512,9 +534,27 @@ function functionNext(){
          "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
          "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
          "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
-         
-        
-        
+         "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
+         "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
+
+         "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
+         "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
+         "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
+         "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
+         "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
+
+         "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
+         "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
+         "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
+         "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
+         "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
+
+         "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
+         "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
+         "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
+         "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
+                 
+             
      
     ]
 ];
