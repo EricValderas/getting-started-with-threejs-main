@@ -249,6 +249,16 @@ function functionNext(){
        "Enamorado de la muerte - RIP",
 
        "Entre dos tierras - Heroes del Silencio",
+       "Feel Good Inc. - Gorillaz",
+       "Friday I´m in love - The Cure",
+       "Gallo negro, gallo rojo - Chicho Sanchez Ferlosio",
+       "Golfa - Extremoduro",
+
+       "Good riddance - Green Day",
+       "Have You Ever Seen The Rain - Creedence Clerwater Revival",
+       "Heart of gold - Neil Young",
+       "Historia triste - Eskorbuto",
+       "Hotel california - Gipsy Kings",
 
          /* "Love Street - The Doors", 
           "Heart Shaped Box - Nirvana",
@@ -259,7 +269,6 @@ function functionNext(){
         
           "Suzie Q. - Creedence Clerwater Revival",
           "I Heard It Through The Grapevine - Creedence Clerwater Revival",
-          "Have You Ever Seen The Rain - Creedence Clerwater Revival",
 
           "Lemon Tree - Fool´s Garden",
           "Beat It - Michael Jackson",
@@ -268,30 +277,11 @@ function functionNext(){
           "Thriller - Michael Jackson",
           "Lithium - Nirvana",
           "Smells Like Teen Spirit - Nirvana",
-
-          
-          
-          
-          
-          
-          
-          
-          
-          
           "Don´t speak - No Doubt",
-          
-          
           "El roce de tu cuerpo - Platero y Tú",
           
           
           
-          "Friday I´m in love - The Cure",
-          "Gallo negro, gallo rojo - Chicho Sanchez Ferlosio",
-          "Golfa - Extremoduro",
-          "Good riddance - Green Day",
-          "Heart of gold - Neil Young",
-          "Historia triste - Eskorbuto",
-          "Hotel california - Gipsy Kings",
           "Indian Summer - The Doors",
           "Ines - Boikot",
           "Jesucristo García - Extremoduro",
@@ -392,6 +382,16 @@ function functionNext(){
         "https://www.dropbox.com/scl/fi/yvm6uropar2n5aw14zbe4/Enamorado-de-la-Muerte_spotdown.org.mp3?rlkey=yo197jla2bkdoaga1z7qozcqy&st=jkmrtvue&dl=1",
 
         "https://www.dropbox.com/scl/fi/2s90b5hjibhubdq64most/Entre-dos-tierras_spotdown.org.mp3?rlkey=erct47s1r7w3ojswih5c2lqow&st=h4af5an8&dl=1",
+        "https://www.dropbox.com/scl/fi/9xu55ctq6epundoitoj65/Feel-Good-Inc._spotdown.org.mp3?rlkey=13wsp97yd0by93ndr0pqy7miw&st=1bfnyudv&dl=1",
+        "https://www.dropbox.com/scl/fi/pmqorrdaeeueo6x74c0xa/Friday-I-m-In-Love_spotdown.org.mp3?rlkey=fuel3git2be4vvnr021ty9fle&st=mam5hels&dl=1",
+        "https://www.dropbox.com/scl/fi/d1ejrzdcaifipd1mdhoum/Gallo-rojo-gallo-negro-Los-dos-gallos_spotdown.org.mp3?rlkey=wnilmwqf6dkaxq5b6qjatfo6f&st=s00v3vog&dl=1",
+        "https://www.dropbox.com/scl/fi/qbwczyaaf4lveq6ink8qb/Golfa_spotdown.org.mp3?rlkey=29f16tniao2087yec35068776&st=gv7k050g&dl=1",
+
+        "https://www.dropbox.com/scl/fi/e56act5hg55iiqm3lta1j/Good-Riddance-Time-of-Your-Life-_spotdown.org.mp3?rlkey=8ddiji6uqm44k7g1lv0j5ofie&st=mlyc7ux1&dl=1",
+        "https://www.dropbox.com/scl/fi/s5w9b1typm2ytiuqgf5yw/Have-You-Ever-Seen-The-Rain_spotdown.org.mp3?rlkey=6trad6sldavbkkq12hex3kfz7&st=2rprsgqm&dl=1",
+        "https://www.dropbox.com/scl/fi/4dd6v34hx319y4sphxr9e/Heart-of-Gold_spotdown.org.mp3?rlkey=6qopewzrnoxu221z5xfc9qd3n&st=62wqojve&dl=1",
+        "https://www.dropbox.com/scl/fi/5q5esg255kuqfi0jsjmge/Historia-triste_spotdown.org.mp3?rlkey=e601182vlr46hjzpfivb7jwov&st=ro5ymm8z&dl=1",
+        "https://www.dropbox.com/scl/fi/52euhpa34c1x6a520l9ol/Hotel-California-2013-Remaster_spotdown.org.mp3?rlkey=msum1dfowey79ls0kqfcs1nkk&st=rq0m8q4k&dl=1",
         
     ],  
     [
@@ -435,6 +435,18 @@ function functionNext(){
          "https://www.dropbox.com/scl/fi/ydmokd2n02i43y6oh40wa/Cuidado_spotdown.org.mp3?rlkey=9wi913ga6r30ihpl78b4oqubm&st=301oz1s3&dl=1",
 
          "https://www.dropbox.com/scl/fi/ydmokd2n02i43y6oh40wa/Cuidado_spotdown.org.mp3?rlkey=9wi913ga6r30ihpl78b4oqubm&st=301oz1s3&dl=1",
+         "https://www.dropbox.com/scl/fi/ydmokd2n02i43y6oh40wa/Cuidado_spotdown.org.mp3?rlkey=9wi913ga6r30ihpl78b4oqubm&st=301oz1s3&dl=1",
+         "https://www.dropbox.com/scl/fi/ydmokd2n02i43y6oh40wa/Cuidado_spotdown.org.mp3?rlkey=9wi913ga6r30ihpl78b4oqubm&st=301oz1s3&dl=1",
+         "https://www.dropbox.com/scl/fi/ydmokd2n02i43y6oh40wa/Cuidado_spotdown.org.mp3?rlkey=9wi913ga6r30ihpl78b4oqubm&st=301oz1s3&dl=1",
+         "https://www.dropbox.com/scl/fi/ydmokd2n02i43y6oh40wa/Cuidado_spotdown.org.mp3?rlkey=9wi913ga6r30ihpl78b4oqubm&st=301oz1s3&dl=1",
+
+         "https://www.dropbox.com/scl/fi/ydmokd2n02i43y6oh40wa/Cuidado_spotdown.org.mp3?rlkey=9wi913ga6r30ihpl78b4oqubm&st=301oz1s3&dl=1",
+         "https://www.dropbox.com/scl/fi/ydmokd2n02i43y6oh40wa/Cuidado_spotdown.org.mp3?rlkey=9wi913ga6r30ihpl78b4oqubm&st=301oz1s3&dl=1",
+         "https://www.dropbox.com/scl/fi/ydmokd2n02i43y6oh40wa/Cuidado_spotdown.org.mp3?rlkey=9wi913ga6r30ihpl78b4oqubm&st=301oz1s3&dl=1",
+         "https://www.dropbox.com/scl/fi/ydmokd2n02i43y6oh40wa/Cuidado_spotdown.org.mp3?rlkey=9wi913ga6r30ihpl78b4oqubm&st=301oz1s3&dl=1",
+          "https://www.dropbox.com/scl/fi/ydmokd2n02i43y6oh40wa/Cuidado_spotdown.org.mp3?rlkey=9wi913ga6r30ihpl78b4oqubm&st=301oz1s3&dl=1",
+        
+        
         
      
     ]
