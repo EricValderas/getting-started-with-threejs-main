@@ -212,7 +212,11 @@ function functionNext(){
        "About a girl - Nirvana", 
        "Adios reina mía - Eskorbuto",
        "Al cantar - Platero y Tú",
+       "All the things she said - T.A.T.U.",
        "American idiot - Green Day",
+       "Alucinante - Platero y tu",
+       "Ama, ama, ama y ensancha el alma - Extremoduro",
+       "Amanece - Chicharrica",
 
        "Baila morena - Maná Zucchero",
        "Blackbird - The Beatles",
@@ -235,6 +239,16 @@ function functionNext(){
        "Cotton Fields - Creedence Clerwater Revival",
        "Creep - Radiohead",
        "Cuidado - Eskorbuto",
+       "Don't Let Me Down - The Beatles",
+       "Don´t look back in anger - Oasis",
+
+       "Dreams - The Cranberries",
+       "Dulce introducción al caos - Extremoduro",
+       "El roce de tu cuerpo - Platero y Tú",
+       "Ellos dicen mierda - La Polla Records",
+       "Enamorado de la muerte - RIP",
+
+       "Entre dos tierras - Heroes del Silencio",
 
          /* "Love Street - The Doors", 
           "Heart Shaped Box - Nirvana",
@@ -242,7 +256,7 @@ function functionNext(){
           "Hey Bulldog - The Beatles",
           "Please Mr Postman - The Beatles",
           "Here Comes The Sun - The Beatles",
-          "Don't Let Me Down - The Beatles",
+        
           "Suzie Q. - Creedence Clerwater Revival",
           "I Heard It Through The Grapevine - Creedence Clerwater Revival",
           "Have You Ever Seen The Rain - Creedence Clerwater Revival",
@@ -259,18 +273,18 @@ function functionNext(){
           
           
           
-          "All the things she said - T.A.T.U.",
-          "Alucinante - Platero y tu",
-          "Ama, ama, ama y ensancha el alma - Extremoduro",
-          "Amanece - Chicharrica",
-          "Don´t look back in anger - Oasis",
+          
+          
+          
+          
+          
           "Don´t speak - No Doubt",
-          "Dreams - The Cranberries",
-          "Dulce introducción al caos - Extremoduro",
+          
+          
           "El roce de tu cuerpo - Platero y Tú",
-          "Ellos dicen mierda - La Polla Records",
-          "Enamorado de la muerte - RIP",
-          "Entre dos tierras - Heroes del Silencio",
+          
+          
+          
           "Friday I´m in love - The Cure",
           "Gallo negro, gallo rojo - Chicho Sanchez Ferlosio",
           "Golfa - Extremoduro",
@@ -342,6 +356,10 @@ function functionNext(){
         "https://www.dropbox.com/scl/fi/hx6igdfki3jbjpx31xqsk/Adios-Reina-Mia_spotdown.org.mp3?rlkey=ifpgzj3gczpy63g7poiv8ls5e&st=8iwvria7&dl=1",
         "https://www.dropbox.com/scl/fi/cs40h3y0kjody4tx9awdb/Al-cantar_spotdown.org.mp3?rlkey=n0nvp115r9wwox1oxwzwosfpi&st=h14n1awv&dl=1",
         "https://www.dropbox.com/scl/fi/f91ro09iq7h7buju8gai8/American-Idiot_spotdown.org.mp3?rlkey=ata5wx9qxgfhreizq3acxuyu6&st=70wg9nip&dl=1",
+        "https://www.dropbox.com/scl/fi/s9jaher65fpzh4z0ks5oc/Alucinante_spotdown.org.mp3?rlkey=4143on8t5f70hncwa9jehcc9i&st=8p6v5w48&dl=1",
+        "https://www.dropbox.com/scl/fi/s9jaher65fpzh4z0ks5oc/Alucinante_spotdown.org.mp3?rlkey=4143on8t5f70hncwa9jehcc9i&st=8p6v5w48&dl=1",
+        "https://www.dropbox.com/scl/fi/pd4n6nk8dx3w6firjti6o/Ama-ama-ama-y-ensancha-el-alma-Versi-n-2004_spotdown.org.mp3?rlkey=dr48q69m34eucjq5x6st48imn&st=0oav0ps2&dl=1",
+        "https://www.dropbox.com/scl/fi/paotf157pdveic29qubpo/Amanece_spotdown.org.mp3?rlkey=z0r9ywpc07bspt0lzb1uh9n41&st=43v6p0nv&dl=1",
 
         "https://www.dropbox.com/scl/fi/akig727uvwmcqek54jcpv/Baila-Morena_spotdown.org.mp3?rlkey=i9bg9tatk587j4w28y1si1cwh&st=in8evg0s&dl=1",
         "https://www.dropbox.com/scl/fi/0g42yrg63uso13fnx771l/Blackbird-Remastered-2009_spotdown.org.mp3?rlkey=bqosof23et3ax2q7ejglwhbo6&st=v2lso2o6&dl=1",
@@ -364,9 +382,22 @@ function functionNext(){
         "https://www.dropbox.com/scl/fi/vbmh29jbxtopgra8kdemm/Cotton-Fields_spotdown.org.mp3?rlkey=dsi6w42rj7indz556jbx86a5o&st=xjkoud3w&dl=1",
         "https://www.dropbox.com/scl/fi/am1uxmgdnvd7zs1lkionq/Creep_spotdown.org.mp3?rlkey=04u2nqc816ca317r9hqrph3jj&st=s202b54c&dl=1",
         "https://www.dropbox.com/scl/fi/ydmokd2n02i43y6oh40wa/Cuidado_spotdown.org.mp3?rlkey=9wi913ga6r30ihpl78b4oqubm&st=301oz1s3&dl=1",
+        "https://www.dropbox.com/scl/fi/mxb3c4iiwl7h3zrs3w9e0/Don-t-Let-Me-Down-Remastered-2009_spotdown.org.mp3?rlkey=a7yc6gttt1h2puntecwhr3gd1&st=jtuhrtr8&dl=1",
+        "https://www.dropbox.com/scl/fi/4nym89oqcg5qlsv7d7rc9/Don-t-Look-Back-In-Anger-Remastered_spotdown.org.mp3?rlkey=xbjy8ejqecge0xwub0agrnia9&st=v295a063&dl=1",
+
+        "https://www.dropbox.com/scl/fi/9n5zlk1xs8uhq2p07ziit/Dreams_spotdown.org.mp3?rlkey=twf7m6w1u2xxq8vt7g1s90cky&st=0hkavrbj&dl=1",
+        "https://www.dropbox.com/scl/fi/e5nef2elokvdfbdf4mnov/Dulce-introducci-n-al-caos_spotdown.org.mp3?rlkey=miyfcuxi6mth9w4q470kguuzh&st=08lgc2y0&dl=1",
+        "https://www.dropbox.com/scl/fi/juq0vwkpap7i2r719iswh/El-roce-de-tu-cuerpo_spotdown.org.mp3?rlkey=9v7v376dpsji1izvomvdyrpkq&st=8y46x0hs&dl=1",
+        "https://www.dropbox.com/scl/fi/k42bqqu30821xpfom1ibw/Ellos-Dicen-Mierda_spotdown.org.mp3?rlkey=654pcagl8c4wem4p0cxqm6wb2&st=fkknsly8&dl=1",
+        "https://www.dropbox.com/scl/fi/yvm6uropar2n5aw14zbe4/Enamorado-de-la-Muerte_spotdown.org.mp3?rlkey=yo197jla2bkdoaga1z7qozcqy&st=jkmrtvue&dl=1",
+
+        "https://www.dropbox.com/scl/fi/2s90b5hjibhubdq64most/Entre-dos-tierras_spotdown.org.mp3?rlkey=erct47s1r7w3ojswih5c2lqow&st=h4af5an8&dl=1",
         
     ],  
     [
+        "https://www.dropbox.com/scl/fi/2mgolka1eftz7z7c9w0il/littlebobandlollipops.jpg?rlkey=01q9snmf4dqcx0thkx3rcete8&st=487w1dua&dl=1",
+        "https://www.dropbox.com/scl/fi/2mgolka1eftz7z7c9w0il/littlebobandlollipops.jpg?rlkey=01q9snmf4dqcx0thkx3rcete8&st=487w1dua&dl=1",
+        "https://www.dropbox.com/scl/fi/2mgolka1eftz7z7c9w0il/littlebobandlollipops.jpg?rlkey=01q9snmf4dqcx0thkx3rcete8&st=487w1dua&dl=1",
         "https://www.dropbox.com/scl/fi/2mgolka1eftz7z7c9w0il/littlebobandlollipops.jpg?rlkey=01q9snmf4dqcx0thkx3rcete8&st=487w1dua&dl=1",
         "https://www.dropbox.com/scl/fi/2mgolka1eftz7z7c9w0il/littlebobandlollipops.jpg?rlkey=01q9snmf4dqcx0thkx3rcete8&st=487w1dua&dl=1",
         "https://www.dropbox.com/scl/fi/2mgolka1eftz7z7c9w0il/littlebobandlollipops.jpg?rlkey=01q9snmf4dqcx0thkx3rcete8&st=487w1dua&dl=1",
@@ -394,7 +425,16 @@ function functionNext(){
          "https://www.dropbox.com/scl/fi/2mgolka1eftz7z7c9w0il/littlebobandlollipops.jpg?rlkey=01q9snmf4dqcx0thkx3rcete8&st=487w1dua&dl=1",
          "https://www.dropbox.com/scl/fi/2mgolka1eftz7z7c9w0il/littlebobandlollipops.jpg?rlkey=01q9snmf4dqcx0thkx3rcete8&st=487w1dua&dl=1",
          "https://www.dropbox.com/scl/fi/ydmokd2n02i43y6oh40wa/Cuidado_spotdown.org.mp3?rlkey=9wi913ga6r30ihpl78b4oqubm&st=301oz1s3&dl=1",
-        
+         "https://www.dropbox.com/scl/fi/ydmokd2n02i43y6oh40wa/Cuidado_spotdown.org.mp3?rlkey=9wi913ga6r30ihpl78b4oqubm&st=301oz1s3&dl=1",
+         "https://www.dropbox.com/scl/fi/ydmokd2n02i43y6oh40wa/Cuidado_spotdown.org.mp3?rlkey=9wi913ga6r30ihpl78b4oqubm&st=301oz1s3&dl=1",
+
+         "https://www.dropbox.com/scl/fi/ydmokd2n02i43y6oh40wa/Cuidado_spotdown.org.mp3?rlkey=9wi913ga6r30ihpl78b4oqubm&st=301oz1s3&dl=1",
+         "https://www.dropbox.com/scl/fi/ydmokd2n02i43y6oh40wa/Cuidado_spotdown.org.mp3?rlkey=9wi913ga6r30ihpl78b4oqubm&st=301oz1s3&dl=1",
+         "https://www.dropbox.com/scl/fi/ydmokd2n02i43y6oh40wa/Cuidado_spotdown.org.mp3?rlkey=9wi913ga6r30ihpl78b4oqubm&st=301oz1s3&dl=1",
+         "https://www.dropbox.com/scl/fi/ydmokd2n02i43y6oh40wa/Cuidado_spotdown.org.mp3?rlkey=9wi913ga6r30ihpl78b4oqubm&st=301oz1s3&dl=1",
+         "https://www.dropbox.com/scl/fi/ydmokd2n02i43y6oh40wa/Cuidado_spotdown.org.mp3?rlkey=9wi913ga6r30ihpl78b4oqubm&st=301oz1s3&dl=1",
+
+         "https://www.dropbox.com/scl/fi/ydmokd2n02i43y6oh40wa/Cuidado_spotdown.org.mp3?rlkey=9wi913ga6r30ihpl78b4oqubm&st=301oz1s3&dl=1",
         
      
     ]
@@ -423,6 +463,7 @@ function functionNext(){
         "https://www.dropbox.com/scl/fi/fj7z0y04boxgfc7oyqhgp/02-Little-Bob-and-the-Lollipops-I-Got-Loaded.mp3?rlkey=ezdw2pycrieaprnlwyjyja8vh&st=ozy5ehv3&dl=1",
         "https://www.dropbox.com/scl/fi/9y0mboifjjsiqeca6jkmi/09-Little-Bob-and-the-Lollipops-Look-Out-Mr.-Heartache.mp3?rlkey=u7j4b9txi3npgwavy5rykb674&st=glv6ty4t&dl=1",
         "https://www.dropbox.com/scl/fi/plp1ct63p6zzw1d4srcw6/04-Little-Bob-and-the-Lollipops-My-Heart-s-On-Fire.mp3?rlkey=drftu6kpkic7xrf56ryy5mbmf&st=1mvw0hrm&dl=1",
+        "https://www.dropbox.com/scl/fi/lhu9xaevyiwmrnnk3t6i9/All-The-Things-She-Said_spotdown.org.mp3?rlkey=7chks83dtcxxb7w7bv94w9ywg&st=z11b8wyw&dl=1",
         "https://www.dropbox.com/scl/fi/6r4ye73pynn539rbfipwd/01-Little-Bob-and-the-Lollipops-Nobody-But-You.mp3?rlkey=muug9jgoacwpyto84db1zj9g0&st=jkoalc19&dl=1",
 
         "https://www.dropbox.com/scl/fi/robk9vmm1dkqxvgkomyfb/06-Little-Bob-and-the-Lollipops-So-In-Need.mp3?rlkey=zltzelczl31nfx24g99pp9djn&st=7htcbx18&dl=1",
@@ -1614,7 +1655,7 @@ const MOB47TillsDor = [
          "La estatua - El corazón del sapo",
          "La noche de los cristales rotos - El corazón del sapo",
          "No me grites - El corazón del sapo",
-         "Stop contol - El corazón del sapo",
+         "Stop control - El corazón del sapo",
         
         ],
         [
