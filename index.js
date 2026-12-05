@@ -306,6 +306,21 @@ function functionNext(){
        "Somebody that I used to know - Gotye",
        "Something in the way - Nirvana",
        "Sonido Amazonico - Chicha Libre",
+       "Starman - David Bowie",
+
+       "Sucede - Extremoduro",
+       "The man who sold the world - Nirvana",
+       "The passenger - Iggy Pop",
+       "Toxicity - System of a Down",
+       "Tras la barra - Platero y Tú",
+
+       "Twist and shout - The Beatles",
+       "Txus - La Polla Records",
+       "Volar - ?",
+       "Where is my mind - Pixies",
+       "Ya no quedan mas cojones - Eskorbuto",
+
+       "Zombie - The Cranberries",
 
          /* "Love Street - The Doors", 
           "Heart Shaped Box - Nirvana",
@@ -335,18 +350,6 @@ function functionNext(){
           "La paloma de la paz - Chicho Sanchez Ferlosio",
           "La rabia y los sueños - Habeas Corpus",
           "La sirena varada - Heroes del Silencio",
-          "Starman - David Bowie",
-          "Sucede - Extremoduro",
-          "The man who sold the world - Nirvana",
-          "The passenger - Iggy Pop",
-          "Toxicity - System of a Down",
-          "Tras la barra - Platero y Tú",
-          "Twist and shout - The Beatles",
-          "Txus - La Polla Records",
-          "Volar - ?",
-          "Where is my mind - Pixies",
-          "Ya no quedan mas cojones - Eskorbuto",
-          "Zombie - The Cranberries",
 
           */
        
@@ -450,7 +453,21 @@ function functionNext(){
         "https://www.dropbox.com/scl/fi/o4j4zehh8rlbqx5xkneld/Somebody-That-I-Used-To-Know_spotdown.org.mp3?rlkey=10twumb9b7g534trlg43hpb0a&st=5ywqs6dp&dl=1",
         "https://www.dropbox.com/scl/fi/eg0itw6cetu1kx48btdmj/Something-In-The-Way_spotdown.org.mp3?rlkey=xz925aubewl8zcsa7yme3rwml&st=bm6px09s&dl=1",
         "https://www.dropbox.com/scl/fi/s9g88tq99oqiupap9pda5/Sonido-Amazonico_spotdown.org.mp3?rlkey=3ob1qon7ccan3ezkqn76fh7ka&st=4n488oap&dl=1",
-        
+        "https://www.dropbox.com/scl/fi/k27phq5nrci6iiyfhd3yd/Starman-2012-Remaster_spotdown.org.mp3?rlkey=z4keurxwro9ex8vqpbo7bxgbj&st=lisfopdj&dl=1",
+
+        "https://www.dropbox.com/scl/fi/qvb5pzftso8qzvjrfdyne/Sucede_spotdown.org.mp3?rlkey=d4vhox61s92ut2hbg14vcm82g&st=gqd38pr6&dl=1",
+        "https://www.dropbox.com/scl/fi/7nmxjzdpllvnfxvx2mdme/The-Man-Who-Sold-The-World-Live_spotdown.org.mp3?rlkey=opxfjvtbn1qwggre1g7r5f6pb&st=eq0165fx&dl=1",
+        "https://www.dropbox.com/scl/fi/bg1sfgamyiqiidhb0riq8/The-Passenger_spotdown.org.mp3?rlkey=u7wdlqjg3dfxluldcgi4x0w9k&st=6ilzqk0q&dl=1",
+        "https://www.dropbox.com/scl/fi/7uwleny74shmawkpg75ty/Toxicity_spotdown.org.mp3?rlkey=1gq2lemero75gln9jm5p0ma5i&st=q4u35zwj&dl=1",
+        "https://www.dropbox.com/scl/fi/npjtrtoczjio39zl9j62g/Tras-la-barra_spotdown.org.mp3?rlkey=avvwl2hg917en37ubzuj5fkkj&st=yt09kdtu&dl=1",
+
+        "https://www.dropbox.com/scl/fi/1x1nl5srv4q3pefq3wm0r/Twist-And-Shout-Remastered-2009_spotdown.org.mp3?rlkey=5bdk04gbophd5j55wf9088lxl&st=re7zltfn&dl=1",
+        "https://www.dropbox.com/scl/fi/esxpiq6lsrf20jccj5soi/Txus_spotdown.org.mp3?rlkey=cw407n4niljspllvdib4dfg5o&st=40h4mx0a&dl=1",
+        "https://www.dropbox.com/scl/fi/1gwvngl9piffste7sr9u5/Volar_spotdown.org.mp3?rlkey=0bnj3ugbfnlad5tc1yhrm80j3&st=v60oebtx&dl=1",
+        "https://www.dropbox.com/scl/fi/a866609d6ue1gowfesb88/Where-Is-My-Mind__spotdown.org.mp3?rlkey=ki8u0b08ztt92dg0l24mfx6n4&st=8kz4mooy&dl=1",
+        "https://www.dropbox.com/scl/fi/wul5ve3zncwsshbqix7cj/Ya-no-quedan-m-s-cojones-Este-maldito-pa-s-Eskorbuto-a-las-elecciones_spotdown.org.mp3?rlkey=iwexkbhigsawexizvlg6ilx2v&st=vo9061nk&dl=1",
+
+        "https://www.dropbox.com/scl/fi/az50ad33qk44w2mt9oke1/Zombie-2025-Remastered_spotdown.org.mp3?rlkey=8jxs7jn1qjapo6omber2yogz0&st=epn94c6j&dl=1",
         
     ],  
     [
@@ -553,8 +570,21 @@ function functionNext(){
          "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
          "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
          "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
+         "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
+
+         "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
+         "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
+         "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
+         "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
+         "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
+
+         "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
+         "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
+         "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
+         "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",
+         "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",        
                  
-             
+         "https://www.dropbox.com/scl/fi/jlpug5wqrnsdo5zuolwoz/ror.jpg?rlkey=gwii0jokieko7zt4wn8kawn8n&st=jfhoijsp&dl=1",    
      
     ]
 ];
